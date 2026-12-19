@@ -16,6 +16,9 @@ During the **v0.x series**, breaking API changes may occur between minor version
 
 ## [Unreleased]
 
+### Changed
+- Bump `golang.org/x/sync` from 0.24.0 to 0.25.0
+
 ### Added
 - `Pool`, the worker pool under the parallel combinators, for building custom ones that honor `ParallelOptions` (including `Prefetch`) and take part in `WithMaxConcurrency` like the built-ins
 
